@@ -1,7 +1,3 @@
-# Data files — don't push raw data to GitHub
-data/
-*.csv
-
 # Python
 __pycache__/
 *.py[cod]
